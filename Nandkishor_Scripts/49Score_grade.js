@@ -1,9 +1,9 @@
-let score = 9;
+let score = 85;
 
 if (score > 90 && score <= 100) {
     console.log("Grade: A  Excellent!!");
 } else if (score > 80 && score <= 90) {
-    console.log ("Grasde : B  Good!!");
+    console.log ("Grade : B  Good!!");
 } else if (score > 70 && score <= 80) {
     console.log ("Grade : C  Average!!");
 } else if (score > 60 && score <= 70) {
